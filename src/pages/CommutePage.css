@@ -1,0 +1,6 @@
+.commute-page .list-table td:first-child,
+.commute-page .list-table th:first-child {
+  min-width: 120px;
+}
+
+

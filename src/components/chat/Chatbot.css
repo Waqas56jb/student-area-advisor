@@ -1,0 +1,135 @@
+.chat-overlay {
+  position: fixed;
+  right: 1.75rem;
+  bottom: 4.75rem;
+  z-index: 60;
+  /* Do not block clicks on the dashboard; only the chat window is interactive */
+  pointer-events: none;
+}
+
+.chat-window {
+  width: 420px;
+  max-width: calc(100vw - 1.5rem);
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.4);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.chat-header {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.chat-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.chat-subtitle {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.chat-icon-btn {
+  border-radius: 999px;
+  border: none;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(148, 163, 184, 0.25);
+  cursor: pointer;
+}
+
+.chat-messages {
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  display: flex;
+}
+
+.chat-message-user {
+  justify-content: flex-end;
+}
+
+.chat-message-assistant {
+  justify-content: flex-start;
+}
+
+.chat-bubble {
+  max-width: 85%;
+  padding: 0.5rem 0.7rem;
+  border-radius: 14px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.chat-message-user .chat-bubble {
+  background: #0b5ed7;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.chat-message-assistant .chat-bubble {
+  background: #f3f4ff;
+  border-bottom-left-radius: 4px;
+  color: #111827;
+}
+
+.chat-input-bar {
+  padding: 0.6rem 0.8rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.35);
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chat-input-bar input {
+  flex: 1;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.8rem;
+}
+
+.chat-send-btn {
+  border-radius: 999px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b5ed7, #2563eb);
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .chat-overlay {
+    right: 0.75rem;
+    bottom: 5rem;
+  }
+
+  .chat-window {
+    width: 100%;
+    max-width: 380px;
+  }
+}
+
+

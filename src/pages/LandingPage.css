@@ -1,0 +1,141 @@
+.landing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.landing-hero {
+  max-width: 980px;
+}
+
+.landing-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.08);
+  color: #1d4ed8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.landing-hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+  color: #111827;
+}
+
+.landing-hero h1 span {
+  color: #0b5ed7;
+}
+
+.landing-hero p {
+  margin: 0 0 1.75rem;
+  color: #4b5563;
+  max-width: 640px;
+}
+
+.landing-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.landing-input-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.5rem 1.4rem;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.landing-input-card h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: #111827;
+}
+
+.input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.9rem;
+}
+
+.input-row label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.input-row label svg {
+  color: #0b5ed7;
+}
+
+.input-row select {
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 0.55rem 0.6rem;
+  font-size: 0.9rem;
+}
+
+.primary-btn {
+  margin-top: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, #0b5ed7, #2563eb);
+  border: none;
+  color: white;
+  border-radius: 999px;
+  padding: 0.6rem 1.3rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+}
+
+.primary-btn svg {
+  font-size: 1rem;
+}
+
+.landing-highlights {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.highlight-card {
+  background: linear-gradient(135deg, #eff6ff, #ffffff);
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(191, 219, 254, 0.8);
+}
+
+.highlight-card h4 {
+  margin: 0 0 0.3rem;
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+.highlight-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+@media (max-width: 900px) {
+  .landing-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
